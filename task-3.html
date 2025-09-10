@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        a=parseInt(prompt("Enter marks for maths out of 100:"));
+        b=parseInt(prompt("Enter marks for science out of 100:"));
+        c=parseInt(prompt("Enter marks for english out of 100:"));
+        d=a+c;
+        e=a+b;
+        f=a+b+c/3*100
+        if(d>180)
+        {
+            if(e>190)
+            {
+                if(f>85)
+                {
+                    document.write("<br>PASS");
+                }else{
+                    document.write("<br>TRY AGAIN");
+                }
+            }else{
+                    document.write("<br>TRY AGAIN");
+                }
+        }else{
+                    document.write("<br>TRY AGAIN");
+                }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

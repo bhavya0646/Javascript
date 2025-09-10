@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calc form</title>
+</head>
+<body>
+    <form name="form">
+    No1:<input type="number" name="no1"/><br><br>
+    No2:<input type="number" name="no2"/><br><br>
+    <select name="operation">
+        <option name="operation" value="addition">Addition</option>
+        <option name="operation" value="subtraction">Subtraction</option>
+        <option name="operation" value="multiplication">Multiplication</option>
+        <option name="operation" value="division">Division</option>
+       
+    </select>
+    <br><br><input type="button" value="Submit" onclick="calc()">
+    </form>
+    <script>
+        function calc()
+        {
+            no1=parseInt(document.form.no1.value);
+            no2=parseInt(document.form.no2.value);
+            operation = document.form.operation.value;
+            if(operation == "addition")
+            {
+                ans=no1+no2;
+                alert(ans);
+            }else if(operation == "subtraction")
+            {
+                ans=no1-no2;
+                alert(ans);
+            }else if(operation == "multiplication")
+            {
+                ans=no1*no2;
+                alert(ans);
+            }else if(operation == "division")
+            {
+                ans=no1/no2;
+                alert(ans);
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <form name="voteForm">
+        Name:<input type="text" name="name"><br><br>
+        Age:<input type="text" name="age"><br><br>
+        gender:<input type="text" name="gender"><br><br>
+        <input type="button" value="vote" onclick="vote()">
+    </form>
+
+    <script>
+        function vote(){
+        let name=document.voteForm.name.value;
+        let age=parseInt(document.voteForm.age.value);
+        let gender=document.voteForm.gender.value;
+
+        if(gender=="male" && age > 17)
+        {
+            alert("Eligible for vote");
+        }
+        else if(gender=="female" && age>21)
+        {
+            alert("eligible for vote");
+        }
+        else
+        {
+            alert("not elgible for vote");
+        }
+    }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <form name="form">
+        First Name:<input type="text" name="firstname" /><br><br>
+        Gender:<input type="radio" name="gender" value="male">Male
+        <input type="radio" name="gender" value="female">Female<br><br>
+        Age:<input type="number" name="age"><br><br>
+        <input type="button" value="Submit" onclick="vote()">
+    </form>
+    <script>
+        function vote() {
+            let gender = document.form.gender.value;
+            let age = parseInt(document.form.age.value);
+            if (gender == "male" && age > 17) {
+
+
+                alert("Eligible for voting");
+            } else if (gender == "female" && age > 21) {
+
+
+                alert("Eligible for voting");
+            } else {
+                alert("Not Eligible for voting");
+            }
+
+
+        }
+    </script>
+
+</body>
+
+</html>

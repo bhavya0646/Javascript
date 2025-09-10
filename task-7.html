@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="form" >
+       Enter your birth year :<input type="number" name="year"><br><br>
+       <input type="button" onclick="check()" value="Check">
+    </form>
+</body>
+<script>
+    function check()
+    {
+       
+        year=parseInt(document.form.year.value);
+        age=2025-year;
+        if(age>=18)
+        {
+            document.write("You're Eligible for voting");
+            document.bgColor="green";
+        }else{
+            document.write("You're not Eligible for voting");
+            document.bgColor="red";
+        }
+    }
+</script>
+</html>

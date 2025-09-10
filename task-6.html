@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="form">
+        Maths<input type="number" name="maths"/><br><br>
+        Science<input type="number" name="science"/><br><br>
+        English<input type="number" name="english"/><br><br>
+        <input type="button" value="Check" onclick="result()" />
+    </form>
+    <script>
+        function result()
+        {
+            a=parseInt(document.form.maths.value);
+            b=parseInt(document.form.science.value);
+            c=parseInt(document.form.english.value);
+            d=(a+b+c)/3*100;
+            if((a+b)>185 && (a+c)>180 && d>80)
+            {
+                alert("Wow,You did it!!");
+            }else
+            {
+                alert("Hehe,you failed!!");
+            }
+        }
+    </script>
+</body>
+</html>
